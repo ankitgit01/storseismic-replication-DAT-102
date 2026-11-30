@@ -97,6 +97,19 @@ Run sequentially: `nb0_1_data_prep_pretrain.ipynb` → `nb0_2_data_prep_finetune
 
 ---
 
+## Acknowledgments & AI Disclosure
+
+- **Upstream Code & Datasets:** We thank the authors of [swag-kaust/storseismic](https://github.com/swag-kaust/storseismic) for the original Track A implementation, as well as the providers of OpenFWI, SEG/EAGE 3-D Salt, Mobil AVO Viking Graben Line 12, USGS Alaska Line 31-81, Stratton 3D, and Equinor Volve 3D OBC.
+- **AI Assistance Disclosure:** AI coding assistants were used to help generate and refactor notebook boilerplate, data-loading utilities, diagnostic plotting scripts, and documentation. All experimental design, model training, geophysical interpretation, and verification of reported metrics were conducted and reviewed by the author.
+
+---
+
+## License
+
+This project's original notebooks and extensions (Track B) are released under the [MIT License](LICENSE). Upstream Track A modules (`storseismic/`, `nb0`–`nb2`) and third-party seismic datasets remain subject to their respective original licenses.
+
+---
+
 ## References
 
 - Harsuko, R., & Alkhalifah, T. A. (2022). *StorSeismic: A New Paradigm in Deep Learning for Seismic Processing*. IEEE Transactions on Geoscience and Remote Sensing, 60, 1–15.
